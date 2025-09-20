@@ -1,0 +1,88 @@
+/* ===== General Styles ===== */
+body {
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    background: #e8f5e9; /* light green background */
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.container {
+    background: #ffffff; /* white card */
+    padding: 40px;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    width: 90%;
+    max-width: 500px;
+}
+
+/* ===== Headings ===== */
+h1, h2 {
+    color: #2e7d32; /* dark green */
+    margin-bottom: 20px;
+}
+
+p {
+    font-size: 16px;
+    color: #388e3c; /* medium green */
+    margin-bottom: 30px;
+}
+
+/* ===== Buttons ===== */
+button {
+    background: #66bb6a; /* medium-light green */
+    color: #fff;
+    border: none;
+    padding: 12px 25px;
+    margin: 10px 0;
+    font-size: 16px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #43a047; /* darker green on hover */
+}
+
+/* ===== Quiz Options ===== */
+.option-btn {
+    display: block;
+    width: 100%;
+    text-align: left;
+    margin: 10px 0;
+    background: #a5d6a7; /* light green for options */
+    color: #1b5e20; /* dark green text */
+    padding: 10px;
+    border-radius: 5px;
+    border: 1px solid #81c784;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.option-btn:hover {
+    background: #81c784; /* slightly darker on hover */
+}
+
+/* ===== Question Counter ===== */
+#question-count {
+    margin-top: 20px;
+    font-weight: bold;
+    color: #2e7d32;
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 600px) {
+    .container {
+        padding: 30px;
+    }
+
+    button {
+        font-size: 14px;
+        padding: 10px 20px;
+    }
+}
